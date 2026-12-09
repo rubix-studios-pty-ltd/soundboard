@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.20.8](https://github.com/rubix-studios-pty-ltd/soundboard/compare/v3.20.7...v3.20.8) (2026-12-09)
+
+### Bug Fixes
+
+* **deps:** update minimum dependencies ([0f49cbb](https://github.com/rubix-studios-pty-ltd/soundboard/commit/0f49cbb3b4c14afa7012752c5db63f4d2c30d3e7))
+
 ## [3.20.7](https://github.com/rubix-studios-pty-ltd/soundboard/compare/v3.20.6...v3.20.7) (2026-12-05)
 
 ### Bug Fixes
