@@ -24,7 +24,7 @@
   "author": "Rubix Studios",
   "license": "MIT",
   "devDependencies": {
-    "@biomejs/biome": "2.6.11",
+    "@biomejs/biome": "2.6.12",
     "@semantic-release/changelog": "^8.0.0",
     "@semantic-release/git": "^12.0.0",
     "@semantic-release/github": "^13.0.2",
@@ -136,5 +136,5 @@
       "output": "release"
     }
   },
-  "packageManager": "pnpm@12.30.1"
+  "packageManager": "pnpm@12.31.0"
 }
