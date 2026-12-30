@@ -7,7 +7,7 @@ ignoredBuiltDependencies:
   - electron-winstaller
 
 minimumReleaseAgeExclude:
-  - semantic-release@26.0.1
+  - semantic-release
 
 onlyBuiltDependencies:
   - "@parcel/watcher"
